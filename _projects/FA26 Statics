@@ -1,0 +1,17 @@
+---
+layout: project
+title: Bridge Design
+description: Class project
+featured: false
+image: /assets/images/profile-pic.png
+imagealt: Pages of calculations
+---
+
+[View the project PDF]({{ '/assets/images/MAE2210PortfolioProject.pdf' | relative_url }})
+
+<iframe
+  src="{{ '/assets/images/MAE2210PortfolioProject.pdf' | relative_url }}"
+  width="100%"
+  height="700"
+  title="Automobile Air-Conditioning System PDF">
+</iframe>
